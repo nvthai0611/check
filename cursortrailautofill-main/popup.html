@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursor Trail Bypass Auto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo-container">
+        <svg class="logo-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="30" fill="url(#gradient1)" stroke="white" stroke-width="2"/>
+          <path d="M20 32L28 40L44 24" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M32 12C32 12 38 18 38 24C38 30 32 36 32 36" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+          <path d="M32 12C32 12 26 18 26 24C26 30 32 36 32 36" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+          <circle cx="32" cy="48" r="2" fill="white" opacity="0.8"/>
+          <circle cx="38" cy="50" r="1.5" fill="white" opacity="0.6"/>
+          <circle cx="26" cy="50" r="1.5" fill="white" opacity="0.6"/>
+          <defs>
+            <linearGradient id="gradient1" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#667eea"/>
+              <stop offset="100%" stop-color="#764ba2"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <h2>Cursor Trail Bypass Auto</h2>
+      </div>
+    </div>
+    
+    <div class="content">
+      <div class="input-group">
+        <label for="bin">Enter BIN:</label>
+        <input type="text" id="bin" placeholder="625967xxxxxxxxxx" maxlength="16">
+      </div>
+      
+      <div class="status" id="status">
+        <p>Enter BIN and visit Stripe checkout page</p>
+      </div>
+      
+      <button id="generateBtn" class="btn btn-primary">
+        Generate & Auto Fill
+      </button>
+      
+      <button id="clearBtn" class="btn btn-secondary">
+        Clear Saved BIN
+      </button>
+      
+      <div class="info">
+        <h4>📝 How to Use:</h4>
+        <ol>
+          <li>Open any Stripe checkout page</li>
+          <li>Click extension icon</li>
+          <li>BIN is pre-filled (625967xxxxxxxxxx)</li>
+          <li>Click "Generate & Auto Fill"</li>
+          <li>Wait - cards will auto-fill instantly!</li>
+        </ol>
+      </div>
+      
+      <div class="saved-bin" id="savedBin" style="display: none;">
+        <p><strong>Saved BIN:</strong> <span id="savedBinValue"></span></p>
+      </div>
+      
+      <div class="footer-section">
+        <a href="https://telegram.dog/cursortempnumber" target="_blank" class="telegram-link">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="telegram-icon">
+            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161l-1.84 8.673c-.138.633-.5.784-1.013.488l-2.804-2.066-1.351 1.3c-.15.15-.275.275-.563.275l.2-2.85 5.175-4.675c.225-.2-.05-.313-.35-.113l-6.388 4.025-2.75-.863c-.6-.187-.612-.6.125-.887l10.738-4.138c.5-.187.937.113.775.888z"/>
+          </svg>
+          <span>Get Free temporary email and mobile number on telegram</span>
+        </a>
+      </div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
+
